@@ -4,6 +4,7 @@ Welcome to my personal developer portfolio!
 
 🌐 Live Portfolio:
 https://sanjanaportfolio-self.vercel.app/
+🌐 Live Portfolio:
 https://sanjana-java-cafe.vercel.app/
 
 💻 GitHub:
